@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+section {
+  margin: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+/* BasicGrid.css */
+.grid-basic {
+  display: grid;
+  grid-template-columns: 100px 100px;
+  grid-template-rows: 50px 50px;
+  gap: 10px;
+}
+
+.grid-basic div {
+  background: #4CAF50;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+}
+
+
+.grid-span{
+ display: grid;
+ grid-template-columns: repeat(2, 100px);
+ gap: 10px;
+ 
+}
+
+.grid-span div {
+  background: #2196F3;
+  color: white;
+  text-align: center;
+  line-height: 50px;
+  height: 50px;
+}
+
+.item1 {
+  grid-column: span 2;
+}
+/* SpanningGrid.css */
+
+
+.grid-responsive{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px; 
+}
+
+
+.grid-responsive div{
+  background: #673AB7;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+/* GridAreas.css */
+.grid-areas {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 150px 1fr;
+  grid-template-rows: 50px 100px 40px;
+  gap: 10px;
+}
+
+.header { grid-area: header; background: #F44336; }
+.sidebar { grid-area: sidebar; background: #FFC107; }
+.main { grid-area: main; background: #8BC34A; }
+.footer { grid-area: footer; background: #00BCD4; }
+
+.grid-areas > div {
+  color: white;
+  padding: 10px;
+}
+
+
+/* DashboardGrid.css */
+.dashboard {
+  display: grid;
+  grid-template-areas:
+    "nav nav"
+    "sidebar main"
+    "sidebar footer";
+  grid-template-columns: 150px 1fr;
+  grid-template-rows: 50px 1fr 40px;
+  height: 300px;
+  gap: 10px;
+}
+
+.nav { grid-area: nav; background: #3F51B5; }
+.sidebar { grid-area: sidebar; background: #9C27B0; }
+.main { grid-area: main; background: #03A9F4; }
+.footer { grid-area: footer; background: #607D8B; }
+
+.dashboard > div {
+  color: white;
+  padding: 10px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.grid-item {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 8px;
+}
+
